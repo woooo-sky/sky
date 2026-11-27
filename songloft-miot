@@ -1,0 +1,6 @@
+{
+  "name": "Songloft Plugin Registry",
+  "plugins": [
+    "https://raw.githubusercontent.com/songloft-org/songloft-plugin-miot/main/plugin.json"
+  ]
+}
